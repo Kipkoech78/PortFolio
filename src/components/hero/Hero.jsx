@@ -21,10 +21,14 @@ function Hero() {
         </h1>
 
         <p>
-          I build reliable Android apps, enterprise integrations, and database-driven
-          systems and I'm expanding into AI/ML to bring intelligence into the products
-          I ship. Final-year Computer Science student at Kabarak University, currently
-          an ICT Intern at Greenland Fedha PLC.
+          I am a Software Systems Developer and Computer Science graduate from
+          Kabarak University, with over three years of hands-on experience building
+          scalable web applications, Android solutions, enterprise systems, and
+          database-driven platforms. Experienced in RESTful API development,
+          healthcare interoperability (HL7 FHIR), ERP systems, and database
+          management. I leverage modern technologies including Kotlin, React,
+          Node.js, Python, and SQL, while expanding my expertise in AI/ML to
+          develop intelligent, reliable, and impactful software solutions.
         </p>
 
         <div className="hero-learning">
