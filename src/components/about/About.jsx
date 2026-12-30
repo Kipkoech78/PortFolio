@@ -25,24 +25,22 @@ function About() {
         </div>
         <div className="about-right">
           <div className="about-paragraph">
+
             <p>
-              I'm a systems developer with a strong foundation in Android
-              development, databases, and enterprise integrations. On mobile,
-              I build with Kotlin and Jetpack Compose — implementing secure
-              authentication, REST/WebSocket integrations, and payment
-              gateways like M-Pesa and PayPal into real applications. On the
-              backend, I work extensively with SQL Server (T-SQL), PostgreSQL,
-              and Firebase, and have hands-on experience with ERP systems
-              through Microsoft Dynamics NAV / Business Central.
+              I'm a Software Systems Developer with a strong foundation in Android development, backend engineering,
+              databases, and enterprise integrations. I build Android applications using Kotlin and Jetpack Compose,
+              implementing secure authentication, RESTful APIs, WebSocket communication, and payment
+              integrations such as M-Pesa and PayPal. On the backend, I work with SQL Server (T-SQL),
+              PostgreSQL, MongoDB, and Firebase, with practical experience in enterprise ERP systems,
+              particularly Microsoft Dynamics NAV and Business Central.
             </p>
+
             <p>
-              I'm currently an ICT Intern at Greenland Fedha PLC, applying
-              these skills daily in a live enterprise environment, while
-              building my own product on the side and expanding into AI/ML
-              with TensorFlow and Keras. Final-year Computer Science student
-              at Kabarak University, with a track record of shipping projects
-              through hackathons and self-directed builds — not just
-              coursework.
+              A Computer Science graduate from Kabarak University, I have hands-on experience delivering software solutions
+              across healthcare, enterprise systems, and digital platforms. Beyond conventional software development,
+              I'm expanding into AI/ML using Python, TensorFlow, and Keras, with a focus on building intelligent,
+              scalable solutions that solve real-world problems. My experience spans collaborative innovation projects,
+              hackathons and independent product development.
             </p>
           </div>
           <div className="about-skills">
